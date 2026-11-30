@@ -1,0 +1,11 @@
+disease,pre_covid_mean_2017_2019,covid_period_mean_2020_2022,post_covid_mean_2023_2024,pct_change_pre_to_covid,pct_change_covid_to_post,unit,age_scope
+Varicella,86475.7,23635.3,29428.0,-72.7,24.5,reported_cases_per_year,all_ages
+Measles,72.0,2.0,28.5,-97.2,1325.0,reported_cases_per_year,all_ages
+Pertussis,598.0,58.3,24170.0,-90.2,41334.3,reported_cases_per_year,all_ages
+Mumps,17376.0,8662.7,7081.0,-50.1,-18.3,reported_cases_per_year,all_ages
+Rubella,5.0,0.7,0.0,-86.7,-100.0,reported_cases_per_year,all_ages
+Hib,1.7,1.0,1.0,-40.0,0.0,reported_cases_per_year,all_ages
+Pneumococcal_infection,573.0,320.3,441.0,-44.1,37.7,reported_cases_per_year,all_ages
+Tetanus,32.0,24.7,26.5,-22.9,7.4,reported_cases_per_year,all_ages
+Diphtheria,0.0,0.0,0.0,,,reported_cases_per_year,all_ages
+Polio,0.0,0.0,0.0,,,reported_cases_per_year,all_ages
