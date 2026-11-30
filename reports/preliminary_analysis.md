@@ -17,7 +17,7 @@
 5. 국가데이터처 영아사망률 지표. https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=H0033&period=N&stts_cd=H003301
 
 ## 3. 코로나19 전후 예방접종률
-질병관리청의 연도별 6세 완전접종률은 다음과 같다.
+질병관리청의 연도별 6세 완전접종률은 다음과 같다. 공개된 연도별 시계열 중 확인 가능한 2018~2025년 수치를 사용했다.
 
 | 연도 | 구분 | 6세 완전접종률 |
 |---:|---|---:|
@@ -28,6 +28,7 @@
 | 2022 | 유행기 | 88.6% |
 | 2023 | 이후 | 89.8% |
 | 2024 | 이후 | 89.4% |
+| 2025 | 이후 | 90.5% |
 | 2025 | 이후 | 90.5% |
 
 2019년 84.8%에서 2020년 83.5%로 1.3%p 하락한 뒤 2023년 89.8%까지 회복·상승했다. 2024년은 89.4%로 전년보다 0.4%p 낮았다. 이는 연도별 해당 연령 아동의 접종 완료율 비교이며, 동일 아동을 추적한 종단자료가 아니다. 또한 2024년부터 공표된 6세 완전접종률은 2018년 출생 코호트의 해당 연령까지 권장된 접종 완료율이다.
@@ -95,7 +96,23 @@
 
 
 ## 9. 그래프
-저장소의 `reports/figures/`에 다음 SVG 그래프를 추가했다.
+저장소의 `reports/figures/`에 다음 SVG 그래프를 추가했다. 아래 이미지는 GitHub에서 바로 볼 수 있다.
+
+### 6세 완전접종률
+![6세 완전접종률 추이](figures/01_childhood_vaccination_coverage.svg)
+
+### 영아 사망률
+![영아 사망률 추이](figures/02_infant_mortality.svg)
+
+### 5세 미만 아동 사망률
+![5세 미만 아동 사망률 추이](figures/03_under5_mortality.svg)
+
+### 기간별 영아 사망률 평균
+![코로나19 전후 영아 사망률 평균](figures/04_period_average_comparison.svg)
+
+### 예방접종률과 영아 사망률의 연도별 관계
+![예방접종률과 영아 사망률의 연도별 관계](figures/05_vaccination_vs_infant_mortality.svg)
+
 
 - `01_childhood_vaccination_coverage.svg`: 2018~2025년 6세 완전접종률
 - `02_infant_mortality.svg`: 2017~2025년 영아 사망률
@@ -106,6 +123,11 @@
 산점도는 연도별 집계값을 비교한 생태학적 분석이며, 백신 접종이 영아 사망률 변화를 직접 일으켰다는 인과 증거가 아니다. 5세 미만 사망률은 영아 사망률과 연령 범위가 다르므로 두 지표를 혼용하지 않는다.
 
 ## 10. 그래프 데이터 출처 추가
+- 질병관리청 2025년 전국 어린이 예방접종률 현황: 2018~2025년 중 2023년 89.8%, 2024년 89.4%, 2025년 90.5%를 확인. https://www.kdca.go.kr/kdca/2847/subview.do
+- 국가데이터처 e-나라지표 영아사망률: 2017~2025년 연도별 수치(2017 2.8‰, 2018 2.8‰, 2019 2.7‰, 2020 2.5‰, 2021 2.4‰, 2022 2.3‰, 2023 2.5‰, 2024 2.4‰, 2025 2.0‰). https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=H0033&period=N&stts_cd=H003301
+- UNICEF Data, Republic of Korea under-five mortality, 2017~2024년. https://data.unicef.org/country/kor/
+
+## 11. 그래프 데이터 출처 추가
 - 질병관리청, 2025년 전국 어린이 예방접종률 현황(2025년 6세 완전접종률 90.5%, 2023~2025 연령별 비교): https://www.kdca.go.kr/kdca/2847/subview.do
 - 국가데이터처 국가 지표체계, 영아사망률(2016~2025): https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=H0033&period=N&stts_cd=H003301
 - UNICEF Data, Republic of Korea under-five mortality (1990~2024): https://data.unicef.org/country/kor/
