@@ -50,11 +50,29 @@
 - 국가데이터처 KOSIS: https://kosis.kr/
 - e-나라지표 영아 사망률: https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=H0033&period=N&stts_cd=H003301
 
-## 8. 그래프
-- `reports/figures/01_childhood_vaccination_coverage.svg`: 어린이 완전접종률
-- `reports/figures/02_infant_mortality.svg`: 영아 사망률(부가 분석)
-- `reports/figures/04_period_average_comparison.svg`: 영아 사망률 기간별 평균(부가 분석)
-- `reports/figures/05_vaccination_vs_infant_mortality.svg`: 접종률과 영아 사망률의 탐색적 관계(부가 분석)
+## 8. 그래프 및 시각화
+
+아래 그래프는 저장소의 SVG 파일을 직접 불러와 README에서 그림으로 표시한다. 각 그림을 클릭하면 원본 SVG를 볼 수 있다.
+
+### 8-1. 주요 감염병 연도별 신고 건수 추이 (2017~2024)
+
+![주요 감염병 연도별 신고 건수 추이](reports/figures/06_covid_disease_trends.svg)
+
+[원본 SVG 보기](reports/figures/06_covid_disease_trends.svg)
+
+### 8-2. 코로나19 전·중·후 기간 평균 신고 건수 비교
+
+![코로나19 전후 기간 평균 신고 건수 비교](reports/figures/07_covid_period_comparison.svg)
+
+[원본 SVG 보기](reports/figures/07_covid_period_comparison.svg)
+
+### 8-3. 6세 아동 완전접종률 추이
+
+![6세 아동 완전접종률 추이](reports/figures/08_childhood_vaccination_coverage.svg)
+
+[원본 SVG 보기](reports/figures/08_childhood_vaccination_coverage.svg)
+
+**그래프 해석 시 주의:** 감염병 그래프는 대한민국 전 연령의 연간 신고 건수이며, 인구분모를 적용한 발생률이 아니다. 첫 번째 그래프는 질병별 규모 차이를 함께 볼 수 있도록 로그 척도를 사용했다. 접종률 그래프는 확인 가능한 2021~2024년 6세 완전접종률만 표시했으며, 2017~2020년 값은 임의로 채우지 않았다. 코로나19 전후 변화만으로 백신의 독립적인 인과효과를 단정할 수 없다.
 
 ---
 **해석상 주의:** 현재 질병별 신고 건수는 대한민국 전 연령 합계다. 연령별 인구분모를 결합하기 전에는 '발생률'이 아니라 '신고 건수'로 표기한다. 코로나19 유행기의 감염병 감소를 예방접종만의 효과로 단정하지 않는다.
