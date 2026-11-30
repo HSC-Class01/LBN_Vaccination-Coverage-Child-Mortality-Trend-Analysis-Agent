@@ -20,7 +20,6 @@
 
 1. ![6세 완전접종률 추이](reports/figures/01_childhood_vaccination_coverage.svg)
 2. ![영아 사망률 추이](reports/figures/02_infant_mortality.svg)
-3. ![5세 미만 아동 사망률 추이](reports/figures/03_under5_mortality.svg)
 4. ![코로나19 전후 영아 사망률 평균](reports/figures/04_period_average_comparison.svg)
 5. ![예방접종률과 영아 사망률 관계](reports/figures/05_vaccination_vs_infant_mortality.svg)
 
@@ -40,3 +39,7 @@
 
 ## 그래프 해석 주의
 예방접종률은 질병관리청 6세 코호트 완전접종률(2018~2025)이며, 2025년부터 발표자료의 연령별 통계가 갱신되어 6세 완전접종률 90.5%를 포함했다. 영아 사망률은 국가데이터처의 공식 통계이며 2025년 2.0‰까지 포함한다. 5세 미만 사망률은 UNICEF/UN IGME의 별도 추정 지표로 2024년까지 표시한다. 예방접종률-영아 사망률 산점도는 연도별 생태학적 비교로 인과관계를 증명하지 않는다.
+
+
+## 분석 범위: 대한민국 한정
+본 프로젝트는 대한민국에서 발표된 질병관리청, 국가데이터처(KOSIS), 국내 공공기관의 통계와 국내 연구자료만을 사용한다. WHO·UNICEF 등 해외 전체 또는 국가 간 비교 수치는 국내 분석 결과에 혼합하지 않는다. 5세 미만 사망률 등 국내에서 동일 기준의 연속 시계열을 확보하지 못한 지표는 검증 전까지 분석 그래프에서 제외한다.
