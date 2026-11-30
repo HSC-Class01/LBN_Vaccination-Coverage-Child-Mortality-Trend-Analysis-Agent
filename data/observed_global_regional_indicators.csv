@@ -1,0 +1,19 @@
+year,geography,indicator,value,unit,source,notes
+2024,World,DTP3 vaccination coverage,84,percent,WHO-UNICEF WUENIC 2025 revision,Global coverage; previous-year comparison reported by WHO-UNICEF
+2025,World,DTP3 vaccination coverage,85,percent,WHO-UNICEF WUENIC 2026 revision,Global coverage
+2025,World,DTP1 vaccination coverage,90,percent,WHO-UNICEF WUENIC 2026 revision,At least one DTP dose
+2025,World,Zero-dose children,13500000,children,WHO-UNICEF WUENIC 2026 revision,Children receiving no routine vaccine dose
+2019,World,DTP3 vaccination coverage,86,percent,WHO-UNICEF WUENIC 2026 revision,WHO-UNICEF states 2025 coverage remains one percentage point below 2019
+2025,South Asia,DTP3 vaccination coverage,92,percent,UNICEF immunization data 2026,Highest regional coverage reported
+2025,West and Central Africa,DTP3 vaccination coverage,71,percent,UNICEF immunization data 2026,Lowest regional coverage reported
+2024,Middle East and North Africa,DTP3 vaccination coverage,79,percent,UNICEF immunization data 2026,Regional comparison
+2025,Middle East and North Africa,DTP3 vaccination coverage,83,percent,UNICEF immunization data 2026,Regional comparison
+2000,World,Under-five mortality rate,76.7,deaths per 1000 live births,UN IGME Child Mortality Report 2025,Global estimate
+2024,World,Under-five mortality rate,37.4,deaths per 1000 live births,UN IGME Child Mortality Report 2025,Global estimate; 90 percent uncertainty interval 36.0 to 40.2
+2024,World,Infant mortality rate,27.7,deaths per 1000 live births,BMJ 2026 UN IGME analysis,Global estimate; 90 percent uncertainty interval 26.8 to 29.6
+2024,World,Under-five deaths,4900000,children,WHO Child Mortality Fact Sheet 2026,Estimated number of deaths
+2024,World,Neonatal deaths,2300000,children,WHO Child Mortality Fact Sheet 2026,First 28 days; 47 percent of under-five deaths
+2024,Sub-Saharan Africa,Under-five mortality rate,71.6,deaths per 1000 live births,WHO Child Mortality Fact Sheet 2026,Highest major region
+2024,Eastern Asia,Under-five mortality rate,5.8,deaths per 1000 live births,UN IGME Child Mortality Report 2025,Regional estimate
+2024,South Asia,Under-five mortality rate,32.8,deaths per 1000 live births,UN IGME Child Mortality Report 2025,Regional estimate
+2024,Eastern and South-Eastern Asia,Under-five mortality rate,13.0,deaths per 1000 live births,UN IGME Child Mortality Report 2025,Combined regional estimate
