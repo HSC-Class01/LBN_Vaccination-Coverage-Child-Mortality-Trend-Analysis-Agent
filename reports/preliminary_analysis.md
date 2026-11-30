@@ -104,9 +104,6 @@
 ### 영아 사망률
 ![영아 사망률 추이](figures/02_infant_mortality.svg)
 
-### 5세 미만 아동 사망률
-![5세 미만 아동 사망률 추이](figures/03_under5_mortality.svg)
-
 ### 기간별 영아 사망률 평균
 ![코로나19 전후 영아 사망률 평균](figures/04_period_average_comparison.svg)
 
@@ -116,7 +113,6 @@
 
 - `01_childhood_vaccination_coverage.svg`: 2018~2025년 6세 완전접종률
 - `02_infant_mortality.svg`: 2017~2025년 영아 사망률
-- `03_under5_mortality.svg`: 2017~2024년 5세 미만 아동 사망률
 - `04_period_average_comparison.svg`: 코로나19 이전·유행기·이후 영아 사망률 평균
 - `05_vaccination_vs_infant_mortality.svg`: 2018~2025년 예방접종률과 영아 사망률의 연도별 산점도
 
@@ -125,9 +121,15 @@
 ## 10. 그래프 데이터 출처 추가
 - 질병관리청 2025년 전국 어린이 예방접종률 현황: 2018~2025년 중 2023년 89.8%, 2024년 89.4%, 2025년 90.5%를 확인. https://www.kdca.go.kr/kdca/2847/subview.do
 - 국가데이터처 e-나라지표 영아사망률: 2017~2025년 연도별 수치(2017 2.8‰, 2018 2.8‰, 2019 2.7‰, 2020 2.5‰, 2021 2.4‰, 2022 2.3‰, 2023 2.5‰, 2024 2.4‰, 2025 2.0‰). https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=H0033&period=N&stts_cd=H003301
-- UNICEF Data, Republic of Korea under-five mortality, 2017~2024년. https://data.unicef.org/country/kor/
 
 ## 11. 그래프 데이터 출처 추가
 - 질병관리청, 2025년 전국 어린이 예방접종률 현황(2025년 6세 완전접종률 90.5%, 2023~2025 연령별 비교): https://www.kdca.go.kr/kdca/2847/subview.do
 - 국가데이터처 국가 지표체계, 영아사망률(2016~2025): https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=H0033&period=N&stts_cd=H003301
-- UNICEF Data, Republic of Korea under-five mortality (1990~2024): https://data.unicef.org/country/kor/
+
+
+## 국내 분석 범위 명확화 및 자료 제한
+본 연구의 분석 대상은 대한민국 영아와 국내 예방접종 정책으로 한정한다. 해외 국가 또는 전 세계의 백신 예방 사망 추정치를 한국의 효과로 환산하거나 비교하지 않는다. 따라서 앞서 참고했던 WHO의 전 세계 예방 사망 추정치는 본 연구의 계산과 결론에서 제외한다.
+
+국내 영아 사망원인 통계에서는 2023~2024년 영아 사망의 가장 큰 원인이 출생전후기에 기원한 특정 병태(2024년 45.2%)이며, 선천기형·변형·염색체 이상(18.4%) 등이 뒤를 잇는다. 이는 영아 사망 전체를 예방접종의 효과로 해석할 수 없음을 보여준다. 백신의 기여도는 백일해, 침습성 폐렴구균질환, Hib 등 백신으로 예방 가능한 감염병에 의한 영아 사망만을 대상으로 따로 추정해야 한다. (출처: 국가데이터처, 2024년 사망원인통계, https://kostat.go.kr/boardDownload.es?bid=218&list_no=438787&seq=4)
+
+국내 0세 사망원인별 통계의 '특정 감염병 및 기생충성 질환'은 감염병 전체를 묶은 상위 분류이므로, 백신으로 예방 가능한 개별 질환의 사망자 수와 동일하지 않다. 질병관리청 감염병 사망보고 통계와 KOSIS 사망원인별 영아 통계를 질병·연령·연도 기준으로 대조한 뒤 백신 기여도를 추정한다.
