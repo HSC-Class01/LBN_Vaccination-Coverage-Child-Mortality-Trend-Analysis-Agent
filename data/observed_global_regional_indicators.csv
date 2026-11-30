@@ -1,22 +1,27 @@
-year,geography,indicator,value,unit,source,notes
-2019,World,DTP3 vaccination coverage,86,percent,WHO-UNICEF WUENIC 2026,Pre-pandemic baseline
-2020,World,DTP3 vaccination coverage,83,percent,WHO-UNICEF WUENIC 2026,Global estimate
-2021,World,DTP3 vaccination coverage,81,percent,WHO-UNICEF WUENIC 2026,Global estimate
-2022,World,DTP3 vaccination coverage,85,percent,WHO-UNICEF WUENIC 2026,Global estimate
-2023,World,DTP3 vaccination coverage,84,percent,WHO-UNICEF WUENIC 2026,Global estimate
-2024,World,DTP3 vaccination coverage,84,percent,WHO-UNICEF WUENIC 2026,Global estimate
-2025,World,DTP3 vaccination coverage,85,percent,WHO-UNICEF WUENIC 2026,Global estimate
-2019,World,DTP1 vaccination coverage,91,percent,WHO-UNICEF WUENIC 2026,Global estimate
-2020,World,DTP1 vaccination coverage,88,percent,WHO-UNICEF WUENIC 2026,Global estimate
-2021,World,DTP1 vaccination coverage,86,percent,WHO-UNICEF WUENIC 2026,Global estimate
-2022,World,DTP1 vaccination coverage,89,percent,WHO-UNICEF WUENIC 2026,Global estimate
-2023,World,DTP1 vaccination coverage,89,percent,WHO-UNICEF WUENIC 2026,Global estimate
-2024,World,DTP1 vaccination coverage,89,percent,WHO-UNICEF WUENIC 2026,Global estimate
-2025,World,DTP1 vaccination coverage,90,percent,WHO-UNICEF WUENIC 2026,Global estimate
-2025,World,Zero-dose children,13500000,children,WHO-UNICEF WUENIC 2026,Children receiving no routine vaccine dose
-2025,World,Under-vaccinated children,19600000,children,WHO-UNICEF WUENIC 2026,Combined zero-dose and partially vaccinated children; reported estimate
-2000,World,Under-five mortality rate,76.7,deaths per 1000 live births,UN IGME Child Mortality Report 2025,Global estimate
-2024,World,Under-five mortality rate,37.4,deaths per 1000 live births,UN IGME Child Mortality Report 2025,Global estimate; 90 percent uncertainty interval 36.0 to 40.2
-2024,World,Under-five deaths,4900000,children,UN IGME Child Mortality Report 2025,Estimated number of deaths; uncertainty interval 4.7 to 5.2 million
-2024,World,Neonatal deaths,2300000,children,UN IGME Child Mortality Report 2025,First 28 days; 47 percent of under-five deaths
-2024,World,Neonatal mortality rate,17.2,deaths per 1000 live births,UN IGME Child Mortality Report 2025,Global estimate
+year,period,geography,indicator,value,unit,source,notes
+2017,pre_covid,South Korea,6-year-old complete vaccination rate,91.5,percent,KDCA National Childhood Vaccination Coverage series,Annual cohort-based complete vaccination rate; 2017 value shown in official time-series graphic
+2018,pre_covid,South Korea,6-year-old complete vaccination rate,88.3,percent,KDCA National Childhood Vaccination Coverage series,Annual cohort-based complete vaccination rate
+2019,pre_covid,South Korea,6-year-old complete vaccination rate,84.8,percent,KDCA National Childhood Vaccination Coverage series,Annual cohort-based complete vaccination rate
+2020,covid_period,South Korea,6-year-old complete vaccination rate,83.5,percent,KDCA National Childhood Vaccination Coverage series,Annual cohort-based complete vaccination rate
+2021,covid_period,South Korea,6-year-old complete vaccination rate,86.1,percent,KDCA National Childhood Vaccination Coverage series,Annual cohort-based complete vaccination rate
+2022,covid_period,South Korea,6-year-old complete vaccination rate,88.6,percent,KDCA National Childhood Vaccination Coverage series,Annual cohort-based complete vaccination rate
+2023,post_covid,South Korea,6-year-old complete vaccination rate,89.8,percent,KDCA National Childhood Vaccination Coverage series,Annual cohort-based complete vaccination rate
+2024,post_covid,South Korea,6-year-old complete vaccination rate,89.4,percent,KDCA 2024 National Childhood Vaccination Coverage,2018 birth cohort; complete schedule through age six
+2017,pre_covid,South Korea,Infant mortality rate,2.8,deaths per 1000 live births,KOSIS Cause of Death Statistics via KICCE 2026 report,Deaths under age one per 1000 live births
+2018,pre_covid,South Korea,Infant mortality rate,2.8,deaths per 1000 live births,KOSIS Cause of Death Statistics via KICCE 2026 report,Deaths under age one per 1000 live births
+2019,pre_covid,South Korea,Infant mortality rate,2.7,deaths per 1000 live births,KOSIS Cause of Death Statistics via KICCE 2026 report,Deaths under age one per 1000 live births
+2020,covid_period,South Korea,Infant mortality rate,2.5,deaths per 1000 live births,KOSIS Cause of Death Statistics via KICCE 2026 report,Deaths under age one per 1000 live births
+2021,covid_period,South Korea,Infant mortality rate,2.4,deaths per 1000 live births,KOSIS Cause of Death Statistics via KICCE 2026 report,Deaths under age one per 1000 live births
+2022,covid_period,South Korea,Infant mortality rate,2.3,deaths per 1000 live births,KOSIS Cause of Death Statistics via KICCE 2026 report,Deaths under age one per 1000 live births
+2023,post_covid,South Korea,Infant mortality rate,2.5,deaths per 1000 live births,KOSIS Cause of Death Statistics via KICCE 2026 report,Deaths under age one per 1000 live births
+2024,post_covid,South Korea,Infant mortality rate,2.4,deaths per 1000 live births,KOSIS Cause of Death Statistics via KICCE 2026 report,Deaths under age one per 1000 live births
+2025,post_covid,South Korea,Infant mortality rate,2.0,deaths per 1000 live births,KOSIS Cause of Death Statistics via KICCE 2026 report,Latest value in 2026 KICCE statistical compendium
+2017,pre_covid,South Korea,Estimated survival to first birthday,99.72,percent,Calculated from infant mortality rate,Approximation: (1 - infant mortality rate/1000)*100; not a life-table survival estimate
+2018,pre_covid,South Korea,Estimated survival to first birthday,99.72,percent,Calculated from infant mortality rate,Approximation: (1 - infant mortality rate/1000)*100; not a life-table survival estimate
+2019,pre_covid,South Korea,Estimated survival to first birthday,99.73,percent,Calculated from infant mortality rate,Approximation: (1 - infant mortality rate/1000)*100; not a life-table survival estimate
+2020,covid_period,South Korea,Estimated survival to first birthday,99.75,percent,Calculated from infant mortality rate,Approximation: (1 - infant mortality rate/1000)*100; not a life-table survival estimate
+2021,covid_period,South Korea,Estimated survival to first birthday,99.76,percent,Calculated from infant mortality rate,Approximation: (1 - infant mortality rate/1000)*100; not a life-table survival estimate
+2022,covid_period,South Korea,Estimated survival to first birthday,99.77,percent,Calculated from infant mortality rate,Approximation: (1 - infant mortality rate/1000)*100; not a life-table survival estimate
+2023,post_covid,South Korea,Estimated survival to first birthday,99.75,percent,Calculated from infant mortality rate,Approximation: (1 - infant mortality rate/1000)*100; not a life-table survival estimate
+2024,post_covid,South Korea,Estimated survival to first birthday,99.76,percent,Calculated from infant mortality rate,Approximation: (1 - infant mortality rate/1000)*100; not a life-table survival estimate
+2025,post_covid,South Korea,Estimated survival to first birthday,99.80,percent,Calculated from infant mortality rate,Approximation: (1 - infant mortality rate/1000)*100; not a life-table survival estimate
