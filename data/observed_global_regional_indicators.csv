@@ -1,27 +1,35 @@
 year,period,geography,indicator,value,unit,source,notes
-2017,pre_covid,South Korea,6-year-old complete vaccination rate,91.5,percent,KDCA National Childhood Vaccination Coverage series,Annual cohort-based complete vaccination rate; 2017 value shown in official time-series graphic
-2018,pre_covid,South Korea,6-year-old complete vaccination rate,88.3,percent,KDCA National Childhood Vaccination Coverage series,Annual cohort-based complete vaccination rate
-2019,pre_covid,South Korea,6-year-old complete vaccination rate,84.8,percent,KDCA National Childhood Vaccination Coverage series,Annual cohort-based complete vaccination rate
-2020,covid_period,South Korea,6-year-old complete vaccination rate,83.5,percent,KDCA National Childhood Vaccination Coverage series,Annual cohort-based complete vaccination rate
-2021,covid_period,South Korea,6-year-old complete vaccination rate,86.1,percent,KDCA National Childhood Vaccination Coverage series,Annual cohort-based complete vaccination rate
-2022,covid_period,South Korea,6-year-old complete vaccination rate,88.6,percent,KDCA National Childhood Vaccination Coverage series,Annual cohort-based complete vaccination rate
-2023,post_covid,South Korea,6-year-old complete vaccination rate,89.8,percent,KDCA National Childhood Vaccination Coverage series,Annual cohort-based complete vaccination rate
-2024,post_covid,South Korea,6-year-old complete vaccination rate,89.4,percent,KDCA 2024 National Childhood Vaccination Coverage,2018 birth cohort; complete schedule through age six
-2017,pre_covid,South Korea,Infant mortality rate,2.8,deaths per 1000 live births,KOSIS Cause of Death Statistics via KICCE 2026 report,Deaths under age one per 1000 live births
-2018,pre_covid,South Korea,Infant mortality rate,2.8,deaths per 1000 live births,KOSIS Cause of Death Statistics via KICCE 2026 report,Deaths under age one per 1000 live births
-2019,pre_covid,South Korea,Infant mortality rate,2.7,deaths per 1000 live births,KOSIS Cause of Death Statistics via KICCE 2026 report,Deaths under age one per 1000 live births
-2020,covid_period,South Korea,Infant mortality rate,2.5,deaths per 1000 live births,KOSIS Cause of Death Statistics via KICCE 2026 report,Deaths under age one per 1000 live births
-2021,covid_period,South Korea,Infant mortality rate,2.4,deaths per 1000 live births,KOSIS Cause of Death Statistics via KICCE 2026 report,Deaths under age one per 1000 live births
-2022,covid_period,South Korea,Infant mortality rate,2.3,deaths per 1000 live births,KOSIS Cause of Death Statistics via KICCE 2026 report,Deaths under age one per 1000 live births
-2023,post_covid,South Korea,Infant mortality rate,2.5,deaths per 1000 live births,KOSIS Cause of Death Statistics via KICCE 2026 report,Deaths under age one per 1000 live births
-2024,post_covid,South Korea,Infant mortality rate,2.4,deaths per 1000 live births,KOSIS Cause of Death Statistics via KICCE 2026 report,Deaths under age one per 1000 live births
-2025,post_covid,South Korea,Infant mortality rate,2.0,deaths per 1000 live births,KOSIS Cause of Death Statistics via KICCE 2026 report,Latest value in 2026 KICCE statistical compendium
-2017,pre_covid,South Korea,Estimated survival to first birthday,99.72,percent,Calculated from infant mortality rate,Approximation: (1 - infant mortality rate/1000)*100; not a life-table survival estimate
-2018,pre_covid,South Korea,Estimated survival to first birthday,99.72,percent,Calculated from infant mortality rate,Approximation: (1 - infant mortality rate/1000)*100; not a life-table survival estimate
-2019,pre_covid,South Korea,Estimated survival to first birthday,99.73,percent,Calculated from infant mortality rate,Approximation: (1 - infant mortality rate/1000)*100; not a life-table survival estimate
-2020,covid_period,South Korea,Estimated survival to first birthday,99.75,percent,Calculated from infant mortality rate,Approximation: (1 - infant mortality rate/1000)*100; not a life-table survival estimate
-2021,covid_period,South Korea,Estimated survival to first birthday,99.76,percent,Calculated from infant mortality rate,Approximation: (1 - infant mortality rate/1000)*100; not a life-table survival estimate
-2022,covid_period,South Korea,Estimated survival to first birthday,99.77,percent,Calculated from infant mortality rate,Approximation: (1 - infant mortality rate/1000)*100; not a life-table survival estimate
-2023,post_covid,South Korea,Estimated survival to first birthday,99.75,percent,Calculated from infant mortality rate,Approximation: (1 - infant mortality rate/1000)*100; not a life-table survival estimate
-2024,post_covid,South Korea,Estimated survival to first birthday,99.76,percent,Calculated from infant mortality rate,Approximation: (1 - infant mortality rate/1000)*100; not a life-table survival estimate
-2025,post_covid,South Korea,Estimated survival to first birthday,99.80,percent,Calculated from infant mortality rate,Approximation: (1 - infant mortality rate/1000)*100; not a life-table survival estimate
+2018,pre_covid,South Korea,"6-year-old complete childhood vaccination rate",88.3,percent,"KDCA National Childhood Vaccination Coverage","6세 해당 출생 코호트의 표준예방접종 일정 완전접종률. 연도별 동일 아동 추적값 아님."
+2019,pre_covid,South Korea,"6-year-old complete childhood vaccination rate",84.8,percent,"KDCA National Childhood Vaccination Coverage","6세 해당 출생 코호트의 표준예방접종 일정 완전접종률. 연도별 동일 아동 추적값 아님."
+2020,covid_period,South Korea,"6-year-old complete childhood vaccination rate",83.5,percent,"KDCA National Childhood Vaccination Coverage","6세 해당 출생 코호트의 표준예방접종 일정 완전접종률. 연도별 동일 아동 추적값 아님."
+2021,covid_period,South Korea,"6-year-old complete childhood vaccination rate",86.1,percent,"KDCA National Childhood Vaccination Coverage","6세 해당 출생 코호트의 표준예방접종 일정 완전접종률. 연도별 동일 아동 추적값 아님."
+2022,covid_period,South Korea,"6-year-old complete childhood vaccination rate",88.6,percent,"KDCA National Childhood Vaccination Coverage","6세 해당 출생 코호트의 표준예방접종 일정 완전접종률. 연도별 동일 아동 추적값 아님."
+2023,post_covid,South Korea,"6-year-old complete childhood vaccination rate",89.8,percent,"KDCA National Childhood Vaccination Coverage","6세 해당 출생 코호트의 표준예방접종 일정 완전접종률. 연도별 동일 아동 추적값 아님."
+2024,post_covid,South Korea,"6-year-old complete childhood vaccination rate",89.4,percent,"KDCA National Childhood Vaccination Coverage","6세 해당 출생 코호트의 표준예방접종 일정 완전접종률. 연도별 동일 아동 추적값 아님."
+2025,post_covid,South Korea,"6-year-old complete childhood vaccination rate",90.5,percent,"KDCA National Childhood Vaccination Coverage","6세 해당 출생 코호트의 표준예방접종 일정 완전접종률. 연도별 동일 아동 추적값 아님."
+2017,pre_covid,South Korea,"Infant mortality rate",2.8,deaths per 1000 live births,"Statistics Korea KOSIS / e-Nara Indicator","영아(생후 1년 미만) 사망률. 출생아 1,000명당."
+2017,pre_covid,South Korea,"Approximate survival to first birthday",99.72,percent,"Calculated from infant mortality rate","단순 환산치 (1-영아사망률/1000)*100; 정식 생명표 생존율 또는 백신의 인과효과 아님."
+2018,pre_covid,South Korea,"Infant mortality rate",2.8,deaths per 1000 live births,"Statistics Korea KOSIS / e-Nara Indicator","영아(생후 1년 미만) 사망률. 출생아 1,000명당."
+2018,pre_covid,South Korea,"Approximate survival to first birthday",99.72,percent,"Calculated from infant mortality rate","단순 환산치 (1-영아사망률/1000)*100; 정식 생명표 생존율 또는 백신의 인과효과 아님."
+2019,pre_covid,South Korea,"Infant mortality rate",2.7,deaths per 1000 live births,"Statistics Korea KOSIS / e-Nara Indicator","영아(생후 1년 미만) 사망률. 출생아 1,000명당."
+2019,pre_covid,South Korea,"Approximate survival to first birthday",99.73,percent,"Calculated from infant mortality rate","단순 환산치 (1-영아사망률/1000)*100; 정식 생명표 생존율 또는 백신의 인과효과 아님."
+2020,covid_period,South Korea,"Infant mortality rate",2.5,deaths per 1000 live births,"Statistics Korea KOSIS / e-Nara Indicator","영아(생후 1년 미만) 사망률. 출생아 1,000명당."
+2020,covid_period,South Korea,"Approximate survival to first birthday",99.75,percent,"Calculated from infant mortality rate","단순 환산치 (1-영아사망률/1000)*100; 정식 생명표 생존율 또는 백신의 인과효과 아님."
+2021,covid_period,South Korea,"Infant mortality rate",2.4,deaths per 1000 live births,"Statistics Korea KOSIS / e-Nara Indicator","영아(생후 1년 미만) 사망률. 출생아 1,000명당."
+2021,covid_period,South Korea,"Approximate survival to first birthday",99.76,percent,"Calculated from infant mortality rate","단순 환산치 (1-영아사망률/1000)*100; 정식 생명표 생존율 또는 백신의 인과효과 아님."
+2022,covid_period,South Korea,"Infant mortality rate",2.3,deaths per 1000 live births,"Statistics Korea KOSIS / e-Nara Indicator","영아(생후 1년 미만) 사망률. 출생아 1,000명당."
+2022,covid_period,South Korea,"Approximate survival to first birthday",99.77,percent,"Calculated from infant mortality rate","단순 환산치 (1-영아사망률/1000)*100; 정식 생명표 생존율 또는 백신의 인과효과 아님."
+2023,post_covid,South Korea,"Infant mortality rate",2.5,deaths per 1000 live births,"Statistics Korea KOSIS / e-Nara Indicator","영아(생후 1년 미만) 사망률. 출생아 1,000명당."
+2023,post_covid,South Korea,"Approximate survival to first birthday",99.75,percent,"Calculated from infant mortality rate","단순 환산치 (1-영아사망률/1000)*100; 정식 생명표 생존율 또는 백신의 인과효과 아님."
+2024,post_covid,South Korea,"Infant mortality rate",2.4,deaths per 1000 live births,"Statistics Korea KOSIS / e-Nara Indicator","영아(생후 1년 미만) 사망률. 출생아 1,000명당."
+2024,post_covid,South Korea,"Approximate survival to first birthday",99.76,percent,"Calculated from infant mortality rate","단순 환산치 (1-영아사망률/1000)*100; 정식 생명표 생존율 또는 백신의 인과효과 아님."
+2025,post_covid,South Korea,"Infant mortality rate",2,deaths per 1000 live births,"Statistics Korea KOSIS / e-Nara Indicator","영아(생후 1년 미만) 사망률. 출생아 1,000명당."
+2025,post_covid,South Korea,"Approximate survival to first birthday",99.8,percent,"Calculated from infant mortality rate","단순 환산치 (1-영아사망률/1000)*100; 정식 생명표 생존율 또는 백신의 인과효과 아님."
+2017,pre_covid,South Korea,"Under-five mortality rate",3.3,deaths per 1000 live births,"UN IGME / UNICEF Data","5세 미만 사망률. UNICEF 국가별 지표; 영아 사망률과 다른 연령 범위."
+2018,pre_covid,South Korea,"Under-five mortality rate",3.2,deaths per 1000 live births,"UN IGME / UNICEF Data","5세 미만 사망률. UNICEF 국가별 지표; 영아 사망률과 다른 연령 범위."
+2019,pre_covid,South Korea,"Under-five mortality rate",3.1,deaths per 1000 live births,"UN IGME / UNICEF Data","5세 미만 사망률. UNICEF 국가별 지표; 영아 사망률과 다른 연령 범위."
+2020,covid_period,South Korea,"Under-five mortality rate",3.1,deaths per 1000 live births,"UN IGME / UNICEF Data","5세 미만 사망률. UNICEF 국가별 지표; 영아 사망률과 다른 연령 범위."
+2021,covid_period,South Korea,"Under-five mortality rate",3,deaths per 1000 live births,"UN IGME / UNICEF Data","5세 미만 사망률. UNICEF 국가별 지표; 영아 사망률과 다른 연령 범위."
+2022,covid_period,South Korea,"Under-five mortality rate",2.9,deaths per 1000 live births,"UN IGME / UNICEF Data","5세 미만 사망률. UNICEF 국가별 지표; 영아 사망률과 다른 연령 범위."
+2023,post_covid,South Korea,"Under-five mortality rate",2.9,deaths per 1000 live births,"UN IGME / UNICEF Data","5세 미만 사망률. UNICEF 국가별 지표; 영아 사망률과 다른 연령 범위."
+2024,post_covid,South Korea,"Under-five mortality rate",2.8,deaths per 1000 live births,"UN IGME / UNICEF Data","5세 미만 사망률. UNICEF 국가별 지표; 영아 사망률과 다른 연령 범위."
