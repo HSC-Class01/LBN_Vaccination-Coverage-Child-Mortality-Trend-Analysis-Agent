@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>대한민국 예방접종·감염병 변화 분석 대시보드</title>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<style>
+:root{--navy:#17324d;--blue:#3676a8;--sky:#eaf3fa;--ink:#203040;--muted:#64748b;--line:#e3eaf0;--bg:#f5f8fb;--white:#fff}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Noto Sans KR",sans-serif}
+header{background:linear-gradient(120deg,#17324d,#28658c);color:white;padding:34px 22px}
+.wrap{max-width:1160px;margin:auto;padding:0 18px}header .eyebrow{font-size:13px;opacity:.8;letter-spacing:.08em}h1{font-size:clamp(23px,4vw,34px);margin:9px 0}header p{margin:0;color:#e1edf5;line-height:1.65}
+main{padding:24px 0 48px}.meta{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}.tag{font-size:12px;padding:6px 10px;background:#e5eef6;border-radius:20px;color:#315c7b}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin:16px 0 22px}.card{background:var(--white);border:1px solid var(--line);border-radius:14px;padding:18px;box-shadow:0 3px 12px #17324d08}
+.kpi-label{font-size:13px;color:var(--muted)}.kpi{font-size:27px;font-weight:750;color:var(--navy);margin:7px 0}.kpi-note{font-size:12px;color:var(--muted)}
+.section-title{font-size:19px;margin:26px 0 12px;color:var(--navy)}.charts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.chart-card{min-height:340px}.chart-card h3{font-size:16px;margin:0 0 6px}.chart-card p{font-size:12px;color:var(--muted);margin:0 0 14px}.canvas-wrap{height:255px;position:relative}
+.toolbar{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:12px 0}.toolbar label{font-size:14px;font-weight:600}select{border:1px solid #cbd5e1;border-radius:8px;padding:9px 12px;background:white;font-size:14px;color:var(--ink)}
+.note{background:#fff8e8;border:1px solid #f3dfad;border-radius:12px;padding:15px 17px;line-height:1.7;font-size:13px;color:#644d1e;margin-top:18px}
+.method{font-size:13px;line-height:1.8;color:#536477}.method ul{padding-left:20px}.foot{margin-top:26px;font-size:12px;color:#718096}
+@media(max-width:800px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.charts{grid-template-columns:1fr}}
+@media(max-width:440px){.grid{grid-template-columns:1fr 1fr}.card{padding:13px}.kpi{font-size:22px}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><div class="eyebrow">PUBLIC HEALTH DATA · SOUTH KOREA</div><h1>예방접종 및 감염병 변화 분석</h1><p>대한민국의 코로나19 유행 전·유행기·이후 감염병 신고 추이와 어린이 예방접종률, 영아 사망률을 살펴보는 데이터 대시보드입니다.</p></div></header>
+<main class="wrap">
+<div class="meta"><span class="tag">분석 지역: 대한민국</span><span class="tag">감염병 신고자료: 2017–2024</span><span class="tag">어린이 접종률: 2018–2025</span><span class="tag">영아 사망률: 2016–2025</span></div>
+<div class="grid">
+<div class="card"><div class="kpi-label">2025년 6세 어린이 완전접종률</div><div class="kpi" id="kpiCoverage">불러오는 중</div><div class="kpi-note">기존 저장 데이터 기준</div></div>
+<div class="card"><div class="kpi-label">2025년 영아 사망률</div><div class="kpi" id="kpiMortality">불러오는 중</div><div class="kpi-note">출생아 1,000명당</div></div>
+<div class="card"><div class="kpi-label">백일해 신고 건수 (2024)</div><div class="kpi" id="kpiPertussis">불러오는 중</div><div class="kpi-note">전국 신고 건수 · 잠정/집계자료</div></div>
+<div class="card"><div class="kpi-label">감염병 분석 기간</div><div class="kpi">2017–2024</div><div class="kpi-note">코로나19 전·유행기·이후</div></div>
+</div>
+<h2 class="section-title">1. 감염병 신고 추이</h2>
+<div class="card">
+<div class="toolbar"><label for="diseaseSelect">감염병 선택</label><select id="diseaseSelect"><option value="백일해">백일해</option><option value="수두">수두</option><option value="홍역">홍역</option><option value="유행성이하선염">유행성이하선염</option><option value="풍진">풍진</option><option value="침습성 폐렴구균감염증">침습성 폐렴구균감염증</option><option value="파상풍">파상풍</option></select></div>
+<div class="canvas-wrap"><canvas id="diseaseChart"></canvas></div>
+</div>
+<h2 class="section-title">2. 코로나19 시기별 감염병 평균 신고 건수</h2>
+<div class="charts">
+<div class="card chart-card"><h3>시기별 평균 비교</h3><p>2017–2019년(이전), 2020–2022년(유행기), 2023–2024년(이후)</p><div class="canvas-wrap"><canvas id="periodChart"></canvas></div></div>
+<div class="card chart-card"><h3>어린이 완전접종률</h3><p>6세 어린이 완전접종률의 연도별 변화 (%)</p><div class="canvas-wrap"><canvas id="coverageChart"></canvas></div></div>
+</div>
+<h2 class="section-title">3. 영아 사망률 변화</h2>
+<div class="card chart-card"><h3>출생아 1,000명당 영아 사망률</h3><p>연도별 추이 · 감염병 신고 건수와 단위가 다릅니다.</p><div class="canvas-wrap"><canvas id="mortalityChart"></canvas></div></div>
+<div class="note"><strong>해석 시 주의사항</strong><br>감염병 수치는 전 국민의 연간 신고 건수이며 인구 10만 명당 발생률이나 영유아만의 발생 건수가 아닙니다. 코로나19 유행기에는 거리두기·마스크 착용·접촉 감소·진단 및 신고 변화 등 여러 요인이 함께 작용했으므로, 시기별 변화만으로 예방접종의 인과적 효과를 단정할 수 없습니다. 어린이 완전접종률은 국가예방접종 지표이며 코로나19 백신 접종률과는 다른 지표입니다. 2024년 일부 감염병 수치는 잠정 또는 자료별 집계 차이가 있을 수 있습니다.</div>
+<h2 class="section-title">4. 자료 및 분석 방법</h2>
+<div class="card method"><ul>
+<li>감염병 연도별 신고 건수: 저장소의 <code>data/kdca_vpd_cases_2017_2024.csv</code></li>
+<li>코로나19 시기별 평균 비교: <code>data/covid_period_disease_summary.csv</code></li>
+<li>어린이 예방접종률: <code>data/child_vaccination_coverage_2018_2025.csv</code></li>
+<li>영아 사망률: <code>data/infant_mortality_2016_2025.csv</code></li>
+<li>시기 구분: 코로나19 이전 2017–2019년, 유행기 2020–2022년, 이후 2023–2024년</li>
+</ul><p>이 페이지는 저장소에 이미 있는 CSV 파일을 읽어 그래프를 표시합니다. 원본 CSV와 보고서 파일은 수정하지 않았습니다.</p></div>
+<div class="foot">대한민국 예방접종·감염병 변화 분석 프로젝트 · GitHub Pages</div>
+</main>
+<script>
+const base='https://raw.githubusercontent.com/HSC-Class01/LBN_Vaccination-Coverage-Child-Mortality-Trend-Analysis-Agent/main/data/';
+async function csv(file){const r=await fetch(base+file);if(!r.ok)throw new Error(file+' 불러오기 실패');const t=await r.text();const lines=t.trim().split(/\r?\n/);const heads=lines.shift().split(',');return lines.map(line=>{const vals=line.split(',');return Object.fromEntries(heads.map((h,i)=>[h,vals[i]]));});}
+const fmt=n=>Number(n).toLocaleString('ko-KR');
+let diseaseRows=[],periodRows=[],coverageRows=[],mortalityRows=[],charts={};
+function chart(id,type,labels,datasets,opts={}){if(charts[id])charts[id].destroy();charts[id]=new Chart(document.getElementById(id),{type,data:{labels,datasets},options:{responsive:true,maintainAspectRatio:false,plugins:{legend:{display:datasets.length>1,position:'bottom'}},scales:{y:{beginAtZero:true}},...opts}});}
+function drawDisease(){const d=document.getElementById('diseaseSelect').value;const rows=diseaseRows.filter(x=>x.disease===d).sort((a,b)=>+a.year- +b.year);chart('diseaseChart','line',rows.map(x=>x.year),[{label:d+' 신고 건수',data:rows.map(x=>+x.reported_cases),borderColor:'#3676a8',backgroundColor:'#3676a822',fill:true,tension:.25}]);}
+async function init(){
+try{
+[diseaseRows,periodRows,coverageRows,mortalityRows]=await Promise.all([
+csv('kdca_vpd_cases_2017_2024.csv'),csv('covid_period_disease_summary.csv'),csv('child_vaccination_coverage_2018_2025.csv'),csv('infant_mortality_2016_2025.csv')]);
+const c=coverageRows.find(x=>x.year==='2025');const m=mortalityRows.find(x=>x.year==='2025');const p=diseaseRows.find(x=>x.year==='2024'&&x.disease==='백일해');
+document.getElementById('kpiCoverage').textContent=c?c.complete_coverage_pct+'%':'자료 없음';
+document.getElementById('kpiMortality').textContent=m?m.infant_deaths_per_1000_live_births:'자료 없음';
+document.getElementById('kpiPertussis').textContent=p?fmt(p.reported_cases)+'명':'자료 없음';
+drawDisease();
+const chosen=['수두','홍역','백일해','유행성이하선염'];const periods=['pre_covid','covid_period','post_covid'];const labels=['코로나19 이전','코로나19 유행기','코로나19 이후'];
+chart('periodChart','bar',labels,chosen.map((d,i)=>{const x=periodRows.find(r=>r.disease==({수두:'Varicella',홍역:'Measles',백일해:'Pertussis',유행성이하선염:'Mumps'}[d]));return {label:d,data:x?[+x.pre_covid_mean_2017_2019,+x.covid_period_mean_2020_2022,+x.post_covid_mean_2023_2024]:[0,0,0]};}));
+chart('coverageChart','line',coverageRows.map(x=>x.year),[{label:'완전접종률 (%)',data:coverageRows.map(x=>+x.complete_coverage_pct),borderColor:'#24836d',backgroundColor:'#24836d22',fill:true,tension:.25}],{scales:{y:{min:75,max:100}}});
+chart('mortalityChart','line',mortalityRows.map(x=>x.year),[{label:'영아 사망률',data:mortalityRows.map(x=>+x.infant_deaths_per_1000_live_births),borderColor:'#b66a49',backgroundColor:'#b66a4922',fill:true,tension:.25}],{scales:{y:{beginAtZero:false}}});
+}catch(e){document.querySelector('main').insertAdjacentHTML('afterbegin','<div class="note">데이터를 불러오지 못했습니다. GitHub Pages가 활성화되었는지, CSV 파일 경로가 맞는지 확인해 주세요. ('+e.message+')</div>');}
+}
+document.getElementById('diseaseSelect').addEventListener('change',drawDisease);init();
+</script>
+</body></html>
