@@ -41,7 +41,20 @@ main{padding:24px 0 48px}.meta{display:flex;gap:8px;flex-wrap:wrap;margin-bottom
 <div class="card chart-card"><h3>시기별 평균 비교</h3><p>2017–2019년(이전), 2020–2022년(유행기), 2023–2024년(이후)</p><div class="canvas-wrap"><canvas id="periodChart"></canvas></div></div>
 <div class="card chart-card"><h3>어린이 완전접종률</h3><p>6세 어린이 완전접종률의 연도별 변화 (%)</p><div class="canvas-wrap"><canvas id="coverageChart"></canvas></div></div>
 </div>
-<h2 class="section-title">3. 영아 사망률 변화</h2>
+<h2 class="section-title">3. 백신 종류별 어린이 예방접종률</h2>
+<div class="charts">
+<div class="card chart-card"><h3>2025년 백신별 접종률</h3><p>질병관리청 2025년 전국 어린이 예방접종률 현황에 보고된 6세 아동 지표 (%)</p><div class="canvas-wrap"><canvas id="vaccineTypeChart"></canvas></div></div>
+<div class="card chart-card"><h3>백신이 예방하는 감염병</h3><p>접종률 수치를 질병별 예방접종과 연결해 해석합니다.</p>
+<div class="method"><ul>
+<li><strong>DTaP 94.7%</strong> — 디프테리아·파상풍·백일해</li>
+<li><strong>MMR 95.6%</strong> — 홍역·유행성이하선염·풍진</li>
+<li><strong>PCV 96.8%</strong> — 폐렴구균 감염증</li>
+<li><strong>수두(VAR) 97.5%</strong> — 수두</li>
+<li><strong>완전접종률 90.5%</strong> — 해당 연령의 표준예방접종 일정 전체 완료 비율</li>
+</ul></div></div>
+</div>
+<div class="note"><strong>중요한 구분</strong><br>위 수치는 어린이 국가예방접종(예: DTaP·MMR·PCV·수두) 접종률이며, 코로나19 백신 접종률이 아닙니다. 현재 저장소에는 코로나19 백신의 연도별 접종률 원자료가 별도로 없어 코로나19 백신 접종률 그래프는 아직 포함하지 않았습니다. 두 지표를 혼합하지 않고 구분해 표시합니다.</div>
+<h2 class="section-title">4. 영아 사망률 변화</h2>
 <div class="card chart-card"><h3>출생아 1,000명당 영아 사망률</h3><p>연도별 추이 · 감염병 신고 건수와 단위가 다릅니다.</p><div class="canvas-wrap"><canvas id="mortalityChart"></canvas></div></div>
 <div class="note"><strong>해석 시 주의사항</strong><br>감염병 수치는 전 국민의 연간 신고 건수이며 인구 10만 명당 발생률이나 영유아만의 발생 건수가 아닙니다. 코로나19 유행기에는 거리두기·마스크 착용·접촉 감소·진단 및 신고 변화 등 여러 요인이 함께 작용했으므로, 시기별 변화만으로 예방접종의 인과적 효과를 단정할 수 없습니다. 어린이 완전접종률은 국가예방접종 지표이며 코로나19 백신 접종률과는 다른 지표입니다. 2024년 일부 감염병 수치는 잠정 또는 자료별 집계 차이가 있을 수 있습니다.</div>
 <h2 class="section-title">4. 자료 및 분석 방법</h2>
@@ -73,6 +86,7 @@ drawDisease();
 const chosen=['수두','홍역','백일해','유행성이하선염'];const periods=['pre_covid','covid_period','post_covid'];const labels=['코로나19 이전','코로나19 유행기','코로나19 이후'];
 chart('periodChart','bar',labels,chosen.map((d,i)=>{const x=periodRows.find(r=>r.disease==({수두:'Varicella',홍역:'Measles',백일해:'Pertussis',유행성이하선염:'Mumps'}[d]));return {label:d,data:x?[+x.pre_covid_mean_2017_2019,+x.covid_period_mean_2020_2022,+x.post_covid_mean_2023_2024]:[0,0,0]};}));
 chart('coverageChart','line',coverageRows.map(x=>x.year),[{label:'완전접종률 (%)',data:coverageRows.map(x=>+x.complete_coverage_pct),borderColor:'#24836d',backgroundColor:'#24836d22',fill:true,tension:.25}],{scales:{y:{min:75,max:100}}});
+chart('vaccineTypeChart','bar',['DTaP','MMR','PCV','수두(VAR)','완전접종률'],[{label:'2025년 접종률 (%)',data:[94.7,95.6,96.8,97.5,90.5],backgroundColor:['#3676a8','#4c8fbd','#5eaa9a','#8bbd8a','#b7a2d3']}],{scales:{y:{min:0,max:100,ticks:{callback:v=>v+'%'}}}});
 chart('mortalityChart','line',mortalityRows.map(x=>x.year),[{label:'영아 사망률',data:mortalityRows.map(x=>+x.infant_deaths_per_1000_live_births),borderColor:'#b66a49',backgroundColor:'#b66a4922',fill:true,tension:.25}],{scales:{y:{beginAtZero:false}}});
 }catch(e){document.querySelector('main').insertAdjacentHTML('afterbegin','<div class="note">데이터를 불러오지 못했습니다. GitHub Pages가 활성화되었는지, CSV 파일 경로가 맞는지 확인해 주세요. ('+e.message+')</div>');}
 }
