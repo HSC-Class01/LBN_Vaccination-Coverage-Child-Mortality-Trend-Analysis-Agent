@@ -79,15 +79,25 @@
 
 [원본 SVG 보기](reports/figures/07_covid_period_comparison.svg)
 
-### 8-3. 6세 아동 완전접종률과 영아 사망률의 관계
+### 8-3. 영아 사망률 및 6세 아동 완전접종률 추이
 
-6세 아동 완전접종률과 영아 사망률을 같은 연도의 관측값으로 비교한 그래프이다. 각 점은 한 해를 나타내며, 두 지표의 연도별 변화 양상을 함께 살펴볼 수 있다.
+**① 영아 사망률**
 
-![6세 아동 완전접종률과 영아 사망률의 관계](reports/figures/05_vaccination_vs_infant_mortality.svg)
+출생아 1,000명당 영아 사망률의 연도별 변화를 보여준다.
 
-[원본 SVG 보기](reports/figures/05_vaccination_vs_infant_mortality.svg)
+![대한민국 영아 사망률](reports/figures/11_korea_infant_mortality.svg)
 
-**해석 시 주의:** 두 지표는 연령 범위와 측정 대상이 다르며, 연도별 집계값을 비교한 탐색적 그래프이다. 이 그래프만으로 예방접종이 영아 사망률 변화의 원인이라고 판단할 수 없다.
+[영아 사망률 그래프 원본 SVG 보기](reports/figures/11_korea_infant_mortality.svg)
+
+**② 6세 아동 완전접종률**
+
+6세 아동의 표준예방접종 일정 완전접종률이 연도별로 어떻게 변화했는지 보여준다.
+
+![6세 아동 완전접종률](reports/figures/10_korea_child_vaccination_coverage.svg)
+
+[6세 아동 완전접종률 그래프 원본 SVG 보기](reports/figures/10_korea_child_vaccination_coverage.svg)
+
+**해석 시 주의:** 두 그래프는 서로 다른 지표의 연도별 추이를 각각 보여준다. 두 지표의 변화가 함께 나타나더라도 예방접종이 영아 사망률 변화의 직접적인 원인이라고 판단할 수 없다.
 
 **데이터 검증 및 해석 주의:** 감염병 그래프는 대한민국 전 연령의 연간 신고 건수이며, 인구분모를 적용한 발생률이 아니다. 현재 저장된 CSV의 수치와 공식 원표를 질병·연도별로 대조한 검증 기록을 추가하기 전까지는 탐색적 분석 결과로 취급한다. 접종률은 확인된 연도·연령·지표 정의를 함께 표시해야 하며, 코로나19 전후 변화만으로 백신의 독립적인 인과효과를 단정할 수 없다.
 
@@ -104,12 +114,6 @@
 
 ### 감염병 신고 건수 추이
 ![대한민국 감염병 신고 건수](reports/figures/09_korea_vpd_trends.svg)
-
-### 6세 아동 완전접종률
-![6세 아동 완전접종률](reports/figures/10_korea_child_vaccination_coverage.svg)
-
-### 영아 사망률
-![대한민국 영아 사망률](reports/figures/11_korea_infant_mortality.svg)
 
 **전체 분석:** [실제 조사·계산·해석 보고서](reports/full_research_report.md)
 
